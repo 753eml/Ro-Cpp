@@ -4,7 +4,7 @@ I'm so happy to say: THE APP IS FINALLY WORKING *SO WELL!!*
 
 ## As happy as I am to release this, everyone deserves to see what they are getting, here are a few previews of the real deal.
 
-Update speeds on my 1 gbps ethernet (not sped up):
+Update speed on my 1 gbps ethernet (not sped up):
 
 https://github.com/user-attachments/assets/ff61d22b-28fb-49f4-b897-85ade8a6340d
 
